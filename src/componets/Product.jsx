@@ -1,0 +1,95 @@
+
+const products = [
+  {
+    id: 1,
+    name: "ساعة كلاسيكية 1",
+    description: "ساعة سويسرية كلاسيكية بتصميم فاخر وجودة عالية.",
+    price: 1500,
+    images: [
+      "/img1.avif",
+      "/img2.avif",
+      "/img4.avif",
+      "/imgf.avif",
+      "/photo-1522312346375-d1a52e2b99b3.avif",
+    ],
+  },
+  {
+    id: 3,
+    name: "ساعة ذهبية 3",
+    description: "ساعة ذهبية فاخرة للرجال والنساء.",
+    price: 2200,
+    images: [
+      "/img4.avif",
+      "/imgf.avif",
+      "/img1.avif",
+      "/img2.avif",
+      "/photo-1551314684-59523f162bab.avif",
+    ],
+  },
+  {
+    id: 4,
+    name: "ساعة فضية 4",
+    description: "ساعة فضية أنيقة بتصميم عصري.",
+    price: 1800,
+    images: [
+      "/imgf.avif",
+      "/img1.avif",
+      "/img2.avif",
+      "/img4.avif",
+      "/photo-1641351546358-c046ab16a9be.avif",
+    ],
+  },
+  {
+    id: 5,
+    name: "ساعة ذكية 5",
+    description: "ساعة ذكية متعددة الوظائف.",
+    price: 2000,
+    images: [
+      "/img1.avif",
+      "/img2.avif",
+      "/img4.avif",
+      "/imgf.avif",
+      "/photo-1690919294307-0a1337e63e62.avif",
+    ],
+  },
+  {
+    id: 6,
+    name: "ساعة جلدية 6",
+    description: "ساعة جلدية فاخرة بتصميم كلاسيكي.",
+    price: 1600,
+    images: [
+      "/img2.avif",
+      "/img4.avif",
+      "/imgf.avif",
+      "/img1.avif",
+      "/premium_photo-1682125779534-76c5debea767.avif",
+    ],
+  },
+  {
+    id: 7,
+    name: "ساعة كرونوغراف 7",
+    description: "ساعة كرونوغراف بتقنيات متقدمة.",
+    price: 2100,
+    images: [
+      "/img4.avif",
+      "/imgf.avif",
+      "/img1.avif",
+      "/img2.avif",
+      "/tis-digital-sideral-category-banner-new.jpg",
+    ],
+  },
+  {
+    id: 8,
+    name: "ساعة نسائية 8",
+    description: "ساعة نسائية أنيقة بتصميم فاخر.",
+    price: 1750,
+    images: [
+      "/imgf.avif",
+      "/img1.avif",
+      "/img2.avif",
+      "/img4.avif",
+      "/Tis-MagNews-1-960x960.webp",
+    ],
+  },
+];
+export default products;
